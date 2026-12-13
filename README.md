@@ -32,7 +32,8 @@ Most people's AI results are inconsistent because their prompts are missing stru
 - **Context-aware checks:** adapts to the prompt type (chatbot system prompt, one-off task, creative or code) and to whether it starts a new conversation or is a follow-up mid-conversation
 - **Prompt generator:** describe what you want and get a structured, production-ready prompt back
 - **Chrome extension:** lint prompts inline and insert generated prompts directly on claude.ai, chatgpt.com and gemini.google.com. A status pill above the prompt box shows when Pebble is checking and how many suggestions it found, and one click adds the fix to your prompt without overwriting what you wrote
-- **Accounts and history:** sign in to keep a history of your analyses
+- **Personalised feedback:** set the language you write in and what you mainly use AI for (coding, writing, research and more), and Pebble explains issues in your language and tunes its suggestions to your work
+- **Accounts and history:** sign in to keep a history of your analyses, switch history off at any time, or delete your saved prompts in one click
 
 <p align="center">
   <img src="docs/pebble-extension.gif" width="720" alt="The Pebble Chrome extension on a chat page: the status pill checks a prompt as it is typed, finds missing context, the suggestion card's apply fix adds a line to fill in, and once it is filled the pill says the prompt looks good">
