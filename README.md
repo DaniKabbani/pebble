@@ -55,7 +55,7 @@ flowchart LR
 
 | Layer | Tools |
 |---|---|
-| Frontend | Next.js 14, React, TypeScript, Tailwind CSS, Framer Motion, Lenis (smooth scrolling), Hairline (animated line illustration) |
+| Frontend | Next.js 14, React, TypeScript, Tailwind CSS, Framer Motion, GSAP (landing page animations), Lenis (smooth scrolling) |
 | AI | Anthropic Claude API |
 | Backend | Next.js API routes on Vercel |
 | Auth and data | Supabase (auth, analysis history) |
