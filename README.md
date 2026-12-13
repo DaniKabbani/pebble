@@ -5,7 +5,7 @@
 <h1 align="center">Pebble: Prompt Linter</h1>
 
 <p align="center">
-  <b>Paste any prompt and see what's weak, why, and how to fix it.</b><br>
+  <b>Get the right answer on the first try, with fewer hallucinations.</b><br>
   A linter for AI prompts, available as a web app and a Chrome extension for Claude, ChatGPT and Gemini.
 </p>
 
