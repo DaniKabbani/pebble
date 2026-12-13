@@ -34,6 +34,12 @@ Most people's AI results are inconsistent because their prompts are missing stru
 - **Chrome extension:** lint prompts inline and insert generated prompts directly on claude.ai, chatgpt.com and gemini.google.com. A status pill above the prompt box shows when Pebble is checking and how many suggestions it found, and one click adds the fix to your prompt without overwriting what you wrote
 - **Accounts and history:** sign in to keep a history of your analyses
 
+<p align="center">
+  <img src="docs/pebble-extension.gif" width="720" alt="The Pebble Chrome extension on a chat page: the status pill checks a prompt as it is typed, finds missing context, the suggestion card's apply fix adds a line to fill in, and once it is filled the pill says the prompt looks good">
+  <br>
+  <sub>The Chrome extension, as the landing page shows it: check, apply the fix, fill in the blanks, done.</sub>
+</p>
+
 ## How it works
 
 Pebble uses a **two-layer design**: an LLM judges the prompt's meaning, then deterministic code turns those judgments into a consistent score.
